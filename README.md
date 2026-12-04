@@ -15,8 +15,8 @@ You read in local time. You write in UTC. Automatically.
 
 ## Requirements
 
-- PHP >= 8.1
-- Laravel 10.x, 11.x, or 12.x
+- PHP >= 8.1 (Laravel 13 requires PHP >= 8.3)
+- Laravel 10.x, 11.x, 12.x, or 13.x
 
 ## Installation
 
@@ -40,7 +40,7 @@ php artisan migrate
 
 Add the Nomad middleware to your application. The middleware detects the user's timezone on each request and persists it to the database for authenticated users (only when the timezone changes).
 
-**Laravel 11/12** (`bootstrap/app.php`):
+**Laravel 11, 12 and 13** (`bootstrap/app.php`):
 
 ```php
 ->withMiddleware(function (Middleware $middleware) {
